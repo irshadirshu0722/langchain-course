@@ -1,0 +1,414 @@
+MUHAMMED IRSHAD ISMAIL A–Z PERSONAL PROFILE Compiled from information
+shared in ChatGPT conversations Last updated: 19 November 2026
+
+NOTE This is a personal profile based on details shared in earlier
+conversations. Some details may have changed or may no longer be
+current. Treat dates, plans, education status, work arrangements, and
+technical decisions as historical unless reconfirmed. This file is
+intended for Muhammed Irshad’s own use.
+
+============================================================ 1. PERSONAL
+BACKGROUND ============================================================
+
+Full name: Muhammed Irshad Ismail Also uses: Irshad Background: From
+Kannur district, Kerala, India; Payyanur is his hometown. Current base
+(most recently shared): Warsaw, Poland. Native language: Malayalam.
+Other language: English; actively working to improve fluency, listening
+comprehension, vocabulary, and confidence. Age: 26 was shared in 2026;
+this may change or may have been approximate. Interests: Programming,
+problem-solving, artificial intelligence, technology, music, and
+football. Learning style: Self-directed, practical, project-oriented,
+and ambitious. Often prefers detailed explanations, step-by-step
+guidance, examples, and clear implementation instructions.
+
+============================================================ 2.
+EDUCATION AND LEARNING
+============================================================
+
+-   Completed Higher Secondary education in Computer Science, with a
+    reported grade of 96%.
+-   Studied for a Bachelor’s degree in Artificial Intelligence at
+    Vistula University in Warsaw, Poland. Previously reported being in
+    the third semester.
+-   Has considered moving to Warsaw University of Technology to study
+    Mechatronics.
+-   Has discussed student-visa, residence-permit, and university-related
+    planning in Poland. Immigration rules and personal status can
+    change; verify current requirements with official authorities.
+-   IELTS: Overall 6.0; Listening 5.5, Reading 5.5, Writing 5.5,
+    Speaking 6.5.
+-   Has studied or explored linear algebra, group theory, rings, fields,
+    permutations, matrices, discrete mathematics, probability, and
+    statistics.
+-   Has worked through university lecture notes and tutorial PDFs and
+    prefers learning one topic at a time.
+-   Has taken or explored courses including Udemy DSA and IBM AI
+    Engineering.
+-   Has studied Azure Machine Learning and prepared an academic
+    presentation related to it.
+-   Has explored 42 Warsaw and asked about its student status, campus
+    attendance, and support for international students.
+
+============================================================ 3. ENGLISH
+AND COMMUNICATION GOALS
+============================================================
+
+-   Wants to become more confident speaking English, especially in
+    technical meetings and professional conversations.
+-   Has reported difficulty understanding long English sentences,
+    following spoken context, and remembering information while
+    listening.
+-   Wants simple, slower explanations and one question at a time during
+    speaking practice.
+-   Prefers to finish speaking before receiving corrections.
+-   Likes feedback that first acknowledges what was communicated, then
+    gives a corrected sentence and explains the improvement.
+-   Benefits from learning three to five useful words at a time, with
+    examples.
+-   Malayalam explanations can help when an English concept is
+    difficult.
+-   Has practised tongue twisters and pronunciation.
+-   Plans to create Malayalam-first technology content, using English
+    technical terms naturally.
+-   Wants to improve Malayalam vocabulary as well.
+
+============================================================ 4. WORK AND
+PROFESSIONAL EXPERIENCE
+============================================================
+
+-   Has worked part-time as a Domino’s delivery rider in Poland.
+-   Has described working approximately three to four days per week,
+    with shifts varying over time.
+-   Has used an electric bicycle for delivery work.
+-   Has discussed Polish work-contract types such as contract of
+    mandate, employment contract, B2B, and internship agreements.
+-   Has been selected for and participated in an Innowise internship
+    programme.
+-   The internship involved backend development, service architecture,
+    databases, testing, DevOps, cloud platforms, and a React frontend.
+-   Has worked with a mentor and discussed technical questions,
+    implementation tasks, and professional development.
+-   Has experienced job-search rejections in Warsaw and has continued
+    improving his CV, cover letters, and applications.
+-   Has asked for job-application materials tailored closely to job
+    descriptions, with relevant keywords and convincing evidence of
+    skills.
+-   Has explored student jobs and additional work opportunities in
+    Warsaw and other European locations.
+
+============================================================ 5.
+TECHNICAL SKILLS
+============================================================
+
+Programming languages: - Python (self-described as advanced) -
+JavaScript - TypeScript - Java - C#
+
+Backend and APIs: - Django - Django REST Framework - FastAPI - Django
+Ninja - SQLAlchemy - Pydantic - REST API design - Async Python and
+AsyncSession - Clean Architecture and layered application design
+
+Frontend and mobile: - React - Next.js - Tailwind CSS - React Native -
+Expo - Kotlin for Android development, including Android TV work
+
+Databases and data: - PostgreSQL - MySQL - MongoDB - Redis - Appwrite -
+Supabase - Pandas - NumPy - Matplotlib
+
+Infrastructure and developer tools: - Docker and Docker Compose - Git
+and GitHub - GitHub Actions - Linux - Nginx - Gunicorn - Celery -
+Vercel - Netlify - Render - DigitalOcean - AWS RDS and S3 - DigitalOcean
+Spaces - Cloudflare Turnstile
+
+AI and computer vision: - Machine-learning fundamentals - LLM
+integration - Retrieval-augmented generation (RAG) - LangChain and
+LangGraph - Gemini - ChatGPT - Llama-family models - Ollama - OpenCV
+
+============================================================ 6. SOFTWARE
+ENGINEERING KNOWLEDGE AND TOPICS
+============================================================
+
+Has studied, implemented, or asked for guidance on: - Clean
+Architecture, domain entities, use cases, commands, schemas,
+repositories, and infrastructure adapters. - Microservices and
+service-to-service architecture. - Authentication, OAuth 2.0, Google
+sign-in, JWT access and refresh tokens. - SQL transactions, ACID,
+isolation levels, read anomalies, MVCC, and WAL. - Database indexes
+including B-tree, hash, unique, GIN, and GiST. - Views, materialized
+views, window functions, and query plans using EXPLAIN. - CAP theorem
+and PACELC. - PostgreSQL versus MySQL. - Alembic migrations and
+SQLAlchemy ORM patterns. - Unit testing, integration testing, pytest,
+and Testcontainers. - Docker-based development and deployment. - CI/CD,
+pre-commit, Makefiles, and the UV Python package manager. - Redis,
+Celery, RabbitMQ, Kafka, SNS, and SQS. - AWS, Google Cloud Platform,
+Azure, serverless systems, containers, and Kubernetes. - Caching, rate
+limiting, signed upload URLs, and secure file storage.
+
+============================================================ 7. PROJECTS
+============================================================
+
+Mindorax AI Study App - An AI-powered study application. - Backend work
+has involved Django Ninja and AI-related functionality.
+
+MyWard - A project involving Django and React Native.
+
+Husly EduTech - An education technology project. - Has used FastAPI,
+Next.js, SQLAlchemy, and PostgreSQL. - Has explored endpoint caching,
+rate limiting, and Cloudflare Turnstile.
+
+TuitionOS ERP - An ERP-related project using Next.js and Appwrite.
+
+KL Electronics E-commerce - An e-commerce project.
+
+Adveno - A digital-signage and advertising SaaS product. - The system is
+intended to manage screens and play advertisements on Android TV
+devices. - Android TV application work uses Kotlin. - Backend
+architecture uses FastAPI, Clean Architecture, PostgreSQL, and
+Supabase. - Product areas include screen management, media management,
+playlists, screen playback, pairing, and cloud synchronisation. - The
+visual direction is a premium dark interface with deep navy backgrounds,
+electric blue and cyan accents, subtle gradients, and rounded cards. -
+Important Android TV screens include Start Connecting, New Screen or
+Reconnect, QR Pairing, Pairing/Connecting Animation, Ads Syncing, and
+Ads Running. - The running screen includes a compact playback/progress
+indication, a sync control, and logout. - Pairing discussions have
+included pairing sessions, tokens, expiration, status polling,
+reconnecting existing screens, and managing active credentials. - Has
+considered using Supabase for authentication and storage, with the
+backend validating and managing application workflows. - Development
+practices include tests, Docker Compose, GitHub Actions, pre-commit, UV,
+and maintaining API documentation. - Has used AI coding tools and wants
+them to follow supplied UI screenshots closely rather than inventing a
+different design.
+
+============================================================ 8. INNOWISE
+INTERNSHIP WORK
+============================================================
+
+The internship programme has covered or planned: - User Management
+Service - SQL and relational databases - Service architecture and
+patterns - Testing - Python ORMs - Notification Service - NoSQL -
+Innotter Service - DevOps - Cloud platforms - React frontend work
+
+User Management Service implementation topics: - FastAPI and Clean
+Architecture. - Pydantic request schemas such as SignupRequest and
+SigninRequest. - Dataclass commands such as SignUpCommand,
+SigninCommand, and RefreshTokenCommand. - Domain entities and SQLAlchemy
+models. - PostgreSQL repository implementation using AsyncSession. - JWT
+token service. - Logging configuration. - Repository and use-case
+structure. - Git branching and collaboration.
+
+============================================================ 9. AI,
+LLMs, AND DATA
+============================================================
+
+-   Interested in applying AI to practical software products.
+-   Has explored Gemini and ChatGPT integrations.
+-   Has used Ollama for local model experiments.
+-   Models mentioned include qwen3:8b, mistral:7b-instruct, and
+    codellama:13b.
+-   Has explored LangChain concepts such as messages, runnables,
+    RunnableParallel, streaming, invocation, agents, and orchestration.
+-   Has explored LangGraph for workflows and agent coordination.
+-   Has studied RAG and LLM integration.
+-   Has researched the impact of AI on early-career software
+    engineering.
+-   Has worked with or explored OpenCV and computer-vision tasks such as
+    object detection.
+-   Has experimented with local model constraints, including limited GPU
+    availability.
+
+============================================================ 10. CLOUD
+AND INFRASTRUCTURE
+============================================================
+
+-   Has deployed or experimented with applications on Render, Netlify,
+    Vercel, DigitalOcean, and AWS services.
+-   Has used AWS RDS and S3.
+-   Has worked with Nginx, Gunicorn, Docker, and Linux deployment
+    environments.
+-   Has investigated socket permissions, database connectivity,
+    migrations, and deployment logs.
+-   Has explored GCP Identity Platform for authentication.
+-   Has discussed a pattern in which a frontend obtains an identity
+    token and the backend validates it.
+-   Has explored CloudFront, Lambda, EC2, ECS, Fargate, EKS, Cognito,
+    and comparable cloud services.
+-   Has compared messaging and event systems such as RabbitMQ, Kafka,
+    SNS, and SQS.
+-   Has explored Supabase authentication, storage, and signed upload
+    URLs.
+
+============================================================ 11.
+DATABASE AND SUBSCRIPTION DESIGN
+============================================================
+
+In a subscription-based product discussion in October/November 2026: -
+Considered Basic, Standard, and Pro plans. - Decided to focus
+subscription allowance on monthly seconds rather than daily or monthly
+request counts. - Considered tracking user credits in a dedicated
+table. - Credits are added after subscription completion or successful
+monthly payment. - Access is checked against remaining credits. - Top-up
+credits are stored separately from subscription credits and do not
+expire. - Top-ups use separate endpoints and webhook handling. -
+Renewal, upgrade, downgrade, cancellation, and subscription replacement
+flows have been discussed. - Considered rollover of unused monthly
+credits with a plan-specific cap. - Discussed Cashfree subscription
+webhooks and statuses. - Has debugged database migration issues,
+including NOT NULL constraint failures.
+
+These are design decisions discussed at that time, not a guarantee that
+the current production implementation is identical.
+
+============================================================ 12.
+PROBLEM-SOLVING AND DSA
+============================================================
+
+-   Has solved hundreds of LeetCode problems; counts mentioned at
+    different times include 250+ and 300+.
+-   Has restarted structured DSA practice using NeetCode.
+-   Wants to identify the hidden pattern behind each problem.
+-   Likes notes that can be saved with each NeetCode problem.
+-   Prefers explanations that cover the intuition, pattern, approach,
+    complexity, and examples.
+-   Has studied arrays, strings, data structures, algorithms, and
+    problem-solving techniques.
+-   Wants to become stronger at explaining solutions, not merely
+    memorising code.
+
+============================================================ 13. CONTENT
+CREATION ============================================================
+
+-   Has considered starting a technology-focused Instagram page.
+-   Wants short videos, often around 30 seconds to one minute.
+-   Prefers Malayalam as the main spoken language, with English
+    technical terms where natural.
+-   Likes a structure with a hook, a short on-camera introduction, the
+    problem, the main explanation, and a call to action.
+-   Has explored CapCut and AI tools for editing.
+-   Wants content to be understandable to Malayalam-speaking learners
+    while still teaching modern technology concepts.
+
+============================================================ 14.
+PERSONAL WORKING STYLE AND PREFERENCES
+============================================================
+
+-   Often asks for detailed, practical, step-by-step instructions.
+-   Likes examples grounded in real software projects.
+-   Prefers clear headings and structured notes.
+-   Frequently asks to proceed one topic or task at a time.
+-   Values technically accurate answers and wants implementation details
+    rather than vague advice.
+-   Often uses AI as a coding partner, tutor, writing assistant, and
+    planning assistant.
+-   Wants prompts for coding agents to include project context,
+    constraints, architecture, and acceptance criteria.
+-   For UI work, wants reference screenshots to be treated as the source
+    of truth.
+-   Wants existing architecture and functionality preserved when
+    modifying a project.
+-   Appreciates corrections and direct feedback when learning.
+-   Often asks for content that can be copied directly into code, notes,
+    applications, or documents.
+
+============================================================ 15.
+FINANCIAL AND PRACTICAL CONTEXT
+============================================================
+
+Previously shared planning details: - Has discussed saving approximately
+2,000 PLN per month. - Has mentioned tuition of approximately 9,500
+PLN. - Has balanced study, part-time work, and software development. -
+Has discussed Polish student work-hour rules and residence-permit
+timing. - These figures and rules are historical and should be checked
+before making financial, legal, or immigration decisions.
+
+============================================================ 16. HEALTH,
+FITNESS, AND DAILY ROUTINE CONTEXT
+============================================================
+
+Previously shared general lifestyle details: - Height: approximately 173
+cm. - Weight: approximately 69 kg. - Has discussed sleep timing and
+calculating bedtime based on full sleep cycles. - Has described a
+routine of preparing rice in a tiffin box in the morning, leaving home
+around 9:00, and eating later in the afternoon. - Has mentioned working
+long shifts and balancing work with study. - Has previously raised
+concerns about concentration, memory, listening comprehension, and
+overthinking. These are personal experiences, not a medical diagnosis.
+
+============================================================ 17.
+INTERESTS ============================================================
+
+-   Software engineering and building useful products.
+-   Artificial intelligence and machine learning.
+-   Backend engineering and system architecture.
+-   Databases and distributed systems.
+-   Cloud computing and DevOps.
+-   Mathematics and problem-solving.
+-   Football and music.
+-   Learning languages and improving communication.
+-   Technology education and content creation.
+
+============================================================ 18. CAREER
+DIRECTION AND AMBITIONS
+============================================================
+
+Based on the goals discussed: - Continue growing as a software engineer,
+especially in Python backend development. - Build stronger foundations
+in algorithms, databases, architecture, testing, and cloud
+infrastructure. - Gain practical professional experience through
+internships and software projects. - Build and improve real products
+rather than only completing tutorials. - Become more confident
+communicating technical ideas in English. - Explore AI engineering and
+practical LLM-powered applications. - Develop a strong professional
+profile, CV, portfolio, and LinkedIn presence. - Continue exploring
+opportunities in Poland and the wider European technology market. -
+Combine software engineering knowledge with interests in AI, embedded
+systems, and mechatronics.
+
+============================================================ 19. A–Z
+QUICK INDEX ============================================================
+
+A — AI, artificial intelligence, Adveno, app development, algorithms. B
+— Backend engineering, bachelor’s studies, databases, business
+applications. C — Clean Architecture, computer vision, cloud computing,
+communication. D — Django, DSA, Docker, digital signage, databases. E —
+English improvement, education technology, e-commerce, engineering. F —
+FastAPI, football, frontend development, finance planning. G — Google
+Cloud, Gemini, Git, GitHub Actions, group theory. H — Husly EduTech,
+higher-secondary Computer Science, hometown Kannur. I — Innowise
+internship, India, IELTS, infrastructure, identity systems. J — Java,
+JavaScript, JWT, job applications. K — Kotlin, Kerala, KL Electronics,
+Mechatronics interests. L — LangChain, LangGraph, Linux, LeetCode, LLMs.
+M — Malayalam, MongoDB, MySQL, Mindorax, mathematics, microservices. N —
+Next.js, NeetCode, Nginx, NoSQL, notifications. O — OpenCV, OAuth 2.0,
+Ollama, ORM, object detection. P — Python, PostgreSQL, Poland,
+programming, problem-solving, probability. Q — QR pairing, qwen models,
+quality-focused development. R — React, React Native, Redis, RAG, REST
+APIs, residence planning. S — SQLAlchemy, Supabase, software
+engineering, screen management, statistics. T — TypeScript, testing,
+technology content, TuitionOS. U — UV package manager, university
+studies, user management services. V — Vistula University, Vercel,
+vocabulary development, video creation. W — Warsaw, Warsaw University of
+Technology interests, web development, work planning. X —
+eXperimentation with AI tools, local models, and new technologies. Y —
+Year-by-year learning, continuous improvement, and personal development.
+Z — Zeal for learning, building, and solving challenging technical
+problems.
+
+============================================================ 20.
+IMPORTANT ACCURACY AND PRIVACY NOTES
+============================================================
+
+-   This profile combines details shared at different times. Some may be
+    outdated, incomplete, or superseded by later decisions.
+-   Project names and technologies describe work or experiments
+    discussed; they do not necessarily mean every project is currently
+    active or publicly released.
+-   Career goals and study plans are intentions, not guaranteed
+    outcomes.
+-   Personal, financial, employment, health, and immigration details
+    should be treated as private.
+-   Do not publish this complete profile publicly without reviewing and
+    removing personal information first.
+-   For a current CV or public biography, use only details that are
+    accurate today and relevant to the opportunity.
+
+END OF PROFILE
