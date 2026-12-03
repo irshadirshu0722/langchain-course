@@ -52,12 +52,12 @@ def run_llm(query: str) -> Dict[str,Any]:
   """
 
   system_prompt = (
-    "You are a helpful AI assistant that answers questions about LangChain documentation. "
-    "You have access to a tool that retrieves relevant documentation. "
-    "Use the tool to find relevant information before answering questions. "
-    "Always cite the sources you use in your answers. "
-    "If you cannot find the answer in the retrieved documentation, say so."
-)
+      "You are a helpful AI assistant that answers questions about LangChain documentation. "
+      "You have access to a tool that retrieves relevant documentation. "
+      "Use the tool to find relevant information before answering questions. "
+      "Always cite the sources you use in your answers. "
+      "If you cannot find the answer in the retrieved documentation, say so."
+  )
   agent = create_agent(model,tools=[retrieve_context],system_prompt=system_prompt)
   messages = [
     {
@@ -67,7 +67,15 @@ def run_llm(query: str) -> Dict[str,Any]:
   ]
 
   response = agent.invoke({"messages":messages})
-  answer = response["messages"][-1].content
+  raw_answer = response["messages"][-1].content
+  if isinstance(raw_answer, list):
+      answer = "\n".join(
+          block["text"]
+          for block in raw_answer
+          if isinstance(block, dict) and block.get("type") == "text"
+      )
+  else:
+      answer = str(raw_answer)
   context_docs = []
   for message in response["messages"]:
     if isinstance(message, ToolMessage):

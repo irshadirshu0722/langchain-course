@@ -66,22 +66,20 @@ async def async_extract(url_batches:List[List[str]]) -> List[Document]:
     all_docs = []
     for batch_num,batch_results in enumerate(results,start=1):
         if isinstance(batch_results, Exception):
-          log_error(f"TavilyExtract: Batch {batch_num} failed - {batch_results}")
-          continue
+            log_error(f"TavilyExtract: Batch {batch_num} failed - {batch_results}")
+            continue
         for result in batch_results:
-          if not result.get("raw_content"):
-              log_warning(f"TavilyExtract: Skipping {result.get('url')} - no content")
-              continue
-          all_docs.append(
-              Document(
+            if not result.get("raw_content"):
+                log_warning(f"TavilyExtract: Skipping {result.get('url')} - no content")
+                continue
+            all_docs.append(
+                Document(
                 page_content=result["raw_content"],
                 metadata={"source":result["url"]}
-              )
+                )
             )
     log_success(f"TavilyExtract: Extraction {len(all_docs)} documents")
     return all_docs 
-
-
 
 async def index_documents_async(
     documents: List[Document],
@@ -144,7 +142,6 @@ async def index_documents_async(
         log_success("All documents successfully indexed!")
     else:
         log_error(f"Failed batches: {failed}")
-
 
 async def main():
     """"""
