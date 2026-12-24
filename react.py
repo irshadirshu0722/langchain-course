@@ -13,4 +13,4 @@ def triple(num:float) -> float:
 
 tools = [TavilySearch(max_results=1),triple]
 
-llm = ChatGoogleGenerativeAI(model="gemini-1.5-lite", temperature=0.2, tools=tools)
+llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite",temperature=0.7).bind_tools(tools)
